@@ -1,0 +1,133 @@
+/* === GAYA DASAR === */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #fff;
+  text-align: center;
+  background: linear-gradient(-45deg, #2b1055, #7597de, #ff4d00, #ff9966);
+  background-size: 400% 400%;
+  animation: gradientMove 12s ease infinite;
+  overflow-x: hidden;
+}
+
+/* Animasi background bergerak */
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* === HEADER === */
+header {
+  background-color: rgba(255, 77, 0, 0.85);
+  color: white;
+  padding: 20px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* === SECTION UMUM === */
+section {
+  background: rgba(255, 255, 255, 0.1);
+  margin: 20px auto;
+  border-radius: 10px;
+  padding: 20px;
+  width: 90%;
+  max-width: 800px;
+  backdrop-filter: blur(6px);
+}
+
+/* === FORM === */
+form {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+form input, form select, form textarea {
+  width: 90%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+}
+
+button {
+  background-color: #ff4d00;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #e63b00;
+  transform: scale(1.05);
+}
+
+/* === KONTAK === */
+#contact p {
+  background-color: rgba(255, 77, 0, 0.7);
+  padding: 10px;
+  border-radius: 5px;
+  width: fit-content;
+  margin: 10px auto;
+}
+
+/* === FOOTER === */
+footer {
+  background-color: rgba(255, 77, 0, 0.85);
+  color: white;
+  padding: 10px;
+}
+
+/* === ANIMASI HUJAN PIZZA === */
+.pizza {
+  position: fixed;
+  top: -120px;
+  width: 100px;
+  height: 100px;
+  background-image: url("IMAGE/pizza.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  opacity: 0.9;
+  z-index: 1;
+  animation: fallPizza 6s linear infinite;
+}
+
+/* Posisi & Delay acak untuk variasi hujan */
+.pizza:nth-child(1) { left: 10%; animation-delay: 0s; }
+.pizza:nth-child(2) { left: 25%; animation-delay: 1s; }
+.pizza:nth-child(3) { left: 40%; animation-delay: 2s; }
+.pizza:nth-child(4) { left: 55%; animation-delay: 0.5s; }
+.pizza:nth-child(5) { left: 70%; animation-delay: 1.5s; }
+.pizza:nth-child(6) { left: 85%; animation-delay: 2.5s; }
+.pizza:nth-child(7) { left: 15%; animation-delay: 3s; }
+.pizza:nth-child(8) { left: 60%; animation-delay: 3.5s; }
+.pizza:nth-child(9) { left: 90%; animation-delay: 4s; }
+
+@keyframes fallPizza {
+  0% {
+    transform: translateY(-120px) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(110vh) rotate(720deg);
+    opacity: 0;
+  }
+}
